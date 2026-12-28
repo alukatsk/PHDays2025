@@ -6,10 +6,10 @@
 
 ## Список плейлистов:
 
-- Школа CISO
-- ИБ как она естт
-- Лица и грани кибербеза
-- Лайфхаки SOC
-- Технологии под сомнением
-- Архитектура ИБ
-- Fast Track 
+- Школа CISO - https://github.com/alukatsk/PHDays2025/tree/main/CISO%20School
+- ИБ как она есть - https://github.com/alukatsk/PHDays2025/tree/main/Cybersecurity%20AS%20IS
+- Лица и грани кибербеза - https://github.com/alukatsk/PHDays2025/tree/main/Cybersecurity%20Faces
+- Лайфхаки SOC - https://github.com/alukatsk/PHDays2025/tree/main/SOC%20Lifehacks
+- Технологии под сомнением - https://github.com/alukatsk/PHDays2025/tree/main/Technologies%20under%20Scrutiny
+- Архитектура ИБ - https://github.com/alukatsk/PHDays2025/tree/main/Cybersecurity%20Architecture
+- Fast Track - https://github.com/alukatsk/PHDays2025/tree/main/Fast%20Track
